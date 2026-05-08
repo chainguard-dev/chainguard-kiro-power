@@ -1,8 +1,8 @@
 ---
 name: chainguard
 displayName: Chainguard
-description: Use Chainguard's secure container images, Wolfi APK packages, and hardened language libraries. Migrate Dockerfiles, find images and packages, and run chainctl workflows.
-keywords: ["chainguard", "wolfi", "container security", "supply chain", "distroless"]
+description: Secure container images, language libraries, supply chain security, and Wolfi APK package workflows using Chainguard's platform. Covers Dockerfile migration, image discovery, package lookup, Chainguard platform management, and securing Java/JavaScript/Python dependencies via Chainguard Libraries.
+keywords: chainguard, cgr.dev, wolfi, distroless, container security, supply chain, apk, chainguard images, enforce, chainctl, sbom, attestation, cve, hardened, migration, libraries, libraries.cgr.dev, maven, gradle, npm, yarn, pnpm, pip, pypi, poetry, uv, java library, python package, javascript package, dependency, secure dependencies
 author: Chainguard
 ---
 
@@ -68,11 +68,3 @@ When helping with Chainguard tasks, always keep these in mind:
 4. **dev vs. non-dev variants** — The `:latest-dev` tag includes a shell and package manager for debugging. Production workloads should use the non-dev tag.
 
 5. **Supply chain verification** — Chainguard images ship with SBOM and Sigstore attestations. When security is a concern, use `cg-api` tools to verify attestations and check provenance.
-
----
-
-## License and support
-
-This power integrates with Chainguard MCP Servers (Apache-2.0).
-- [Privacy Policy](https://www.chainguard.dev/privacy-policy)
-- [Support](https://www.chainguard.dev/contact)
