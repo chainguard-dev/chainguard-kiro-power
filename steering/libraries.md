@@ -28,10 +28,10 @@ The current Chainguard MCP servers do not cover Libraries. This workflow is base
    #   -o json            machine-readable output (use to extract identity/secret in scripts).
 
    # JavaScript shortcut: writes a project-level .npmrc for you.
-   #   - bare command uses your current Chainguard session
-   #   - --pull-token requests a long-lived pull token (CI-friendly)
+   #   - bare command creates a long-lived pull token (CI-friendly)
+   #   - --pull-token=false uses your current Chainguard session (expires within the hour)
    chainctl auth configure-npm
-   chainctl auth configure-npm --pull-token --ttl=24h
+   chainctl auth configure-npm --ttl=24h
 
    # OCI/registry credential helper (unchanged):
    chainctl auth configure-docker
@@ -160,10 +160,10 @@ export CHAINGUARD_JAVASCRIPT_TOKEN="<your-token>"
 ### npm — quickest path: `chainctl auth configure-npm`
 For most users, skip the manual `.npmrc` construction below and run:
 ```bash
-chainctl auth configure-npm                       # uses your current session
-chainctl auth configure-npm --pull-token --ttl=24h # long-lived pull token, CI-friendly
+chainctl auth configure-npm                    # long-lived pull token, CI-friendly
+chainctl auth configure-npm --pull-token=false # your current session's token, expires within the hour
 ```
-This writes a project-level `.npmrc` with the registry URL and basic-auth credentials. Only fall back to the manual steps if you need a hand-built `.npmrc` (e.g., templating into another tool).
+This writes a project-level `.npmrc` with the registry URL and basic-auth credentials. Each run creates a new pull token; a Starter organization holds at most 5 unexpired pull tokens (`chainctl auth pull-token list` shows them), and `--pull-token=false` uses none. Only fall back to the manual steps if you need a hand-built `.npmrc` (e.g., templating into another tool).
 
 ### npm — manual direct access (.npmrc)
 ```bash
