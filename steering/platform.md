@@ -109,7 +109,8 @@ Every Chainguard image includes a Software Bill of Materials (SBOM) and Sigstore
 # View SBOM for an image
 cosign download attestation \
   --predicate-type https://spdx.dev/Document \
-  cgr.dev/chainguard/python:latest | jq -r '.payload' | base64 -d | jq
+  cgr.dev/chainguard/python:latest \
+  | jq -es 'map((.dsseEnvelope.payload // .payload) | @base64d | fromjson) | first // error("no SBOM attestation")'
 ```
 
 Use `cg-api` to query SBOM data programmatically via the platform API.
