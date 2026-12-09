@@ -9,7 +9,7 @@ description: Workflow for migrating Java, JavaScript, and Python projects to use
 Replace or front standard package registries (Maven Central, npm, PyPI) with Chainguard Libraries — rebuilt, signed, SLSA L3-compliant packages that eliminate 99.7% of supply chain malware by design.
 
 ## No MCP backing — documentation-driven
-The current Chainguard MCP servers do not cover Libraries. This workflow is based on official Chainguard documentation. Always direct users to `https://edu.chainguard.dev/chainguard/libraries/` for the latest configuration details.
+The current Chainguard MCP servers do not cover Libraries. This workflow is based on official Chainguard documentation. Always direct users to `https://www.chainguard.dev/docs/chainguard/libraries` for the latest configuration details.
 
 ## Prerequisites
 

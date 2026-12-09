@@ -145,7 +145,7 @@ Just say yes and Kiro will walk you through the `pip.conf` or `pyproject.toml` c
 ## Resources
 
 - [Chainguard Images catalog](https://images.chainguard.dev)
-- [Chainguard Academy docs](https://edu.chainguard.dev)
+- [Chainguard Academy docs](https://www.chainguard.dev/docs)
 - [Chainguard Libraries](https://www.chainguard.dev/libraries)
-- [chainctl CLI reference](https://edu.chainguard.dev/chainguard/chainctl-usage/)
-- [Wolfi OS](https://edu.chainguard.dev/open-source/wolfi/overview/)
+- [chainctl CLI reference](https://www.chainguard.dev/docs/platform/chainctl-usage)
+- [Wolfi OS](https://www.chainguard.dev/supply-chain-security-101/wolfi-overview)
